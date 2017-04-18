@@ -58,7 +58,7 @@
 
     ```
 
-6. Build remoteAudio
+6. Build gorigctl
 
     ```bash
 
